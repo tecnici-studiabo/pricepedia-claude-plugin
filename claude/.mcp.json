@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "pricepedia": {
+      "type": "http",
+      "url": "https://www.pricepedia.it/pricepedia/mcp"
+    }
+  }
+}

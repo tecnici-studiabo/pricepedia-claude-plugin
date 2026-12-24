@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pricepedia": {
+      "type": "streamable-http",
+      "url": "https://www.pricepedia.it/pricepedia/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "mixed",
+            "authorizationUrl": "https://www.pricepedia.it/oauth/authorize/",
+            "tokenUrl": "https://www.pricepedia.it/oauth/token/",
+            "client": {
+              "mode": "provided",
+              "clientId": "pricepedia-chatgpt",
+              "tokenEndpointAuthMethod": "none"
+            },
+            "baseScopes": ["mcp:read", "openid", "email"]
+          }
+        }
+      }
+    }
+  }
+}

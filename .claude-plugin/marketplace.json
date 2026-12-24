@@ -1,0 +1,15 @@
+{
+  "name": "pricepedia",
+  "description": "Plugin ufficiale PricePedia di Studiabo SRL.",
+  "owner": {
+    "name": "Studiabo SRL",
+    "url": "https://www.pricepedia.it/"
+  },
+  "plugins": [
+    {
+      "name": "pricepedia",
+      "source": "./claude",
+      "description": "Prezzi, previsioni e analisi di materie prime, semilavorati e commodity, direttamente nella tua chat. Il Magazine PricePedia e le serie libere sono consultabili senza account; collegando il tuo account PricePedia puoi analizzare tutte le banche dati a cui hai accesso."
+    }
+  ]
+}

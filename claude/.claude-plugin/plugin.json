@@ -1,0 +1,27 @@
+{
+  "name": "pricepedia",
+  "displayName": "PricePedia",
+  "version": "1.2.0",
+  "description": "Prezzi, previsioni e analisi di materie prime, semilavorati e commodity, direttamente nella tua chat. Il Magazine PricePedia e le serie libere sono consultabili senza account; collegando il tuo account PricePedia puoi analizzare tutte le banche dati a cui hai accesso.",
+  "author": {
+    "name": "Studiabo SRL",
+    "url": "https://www.pricepedia.it/"
+  },
+  "homepage": "https://www.pricepedia.it/",
+  "repository": "https://github.com/tecnici-studiabo/pricepedia-claude-plugin",
+  "license": "GPL-3.0-only",
+  "privacyPolicyUrl": "https://www.studiabo.it/PrivacyPlugin.html",
+  "termsOfServiceUrl": "https://www.studiabo.it/TerminiPlugin.html",
+  "supportUrl": "https://www.pricepedia.it/profilo/contatti/",
+  "documentationUrl": "https://www.pricepedia.it/pages/guida-e-documenti/",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "prezzi",
+    "materie prime",
+    "commodity",
+    "semilavorati",
+    "previsioni",
+    "approvvigionamenti",
+    "acquisti"
+  ]
+}
